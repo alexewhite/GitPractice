@@ -16,6 +16,8 @@ struct ContentView: View {
                 .font(.title)
                 .fontWeight(.heavy)
             Image("kangaroo2")
+                .resizable()
+                .aspectRatio(contentMode: .fit)
 
         }
         .padding()
