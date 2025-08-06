@@ -15,7 +15,8 @@ struct ContentView: View {
             Text("Change 2")
                 .font(.title)
                 .fontWeight(.heavy)
-            
+            Image("kangaroo2")
+
         }
         .padding()
     }
